@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/ShashankGonnabattula/Online-Examination-System.", 
+  "homepage": "https://github.com/vamsimerla/Online_Examination_System.git", 
   "scripts": {
     "dev": "vite",
     "build": "vite build",
